@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="shortcut icon" href="Domino's_pizza_logo.svg.png" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dominos Pizza</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo"><img src="Domino's_pizza_logo.svg.png" alt=""></div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#order">Order</a></li>
+      <li><a href="#footer">Contact</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+  </nav>
+  <div class="hero" id="hero">
+    <h1>Dominos Pizza</h1>
+    <h3>Delicious and Tasty Pizza Here for you</h3>
+    <button class="btn1">Order</button>
+    <button class="btn2">Pick-Up</button>
+  </div>
+  <section class="menu" id="menu">
+  <h2>Menu</h2>
+
+  <div class="pizza-grid">
+    <div class="pizza-card">
+      <img src="pepperoni.png" alt="Pepperoni Pizza">
+      <h3>Pepperoni Pizza</h3>
+      <p class="price">$10</p>
+      <button onclick="orderPizza('Pepperoni Pizza')">Order</button>
+    </div>
+
+    <div class="pizza-card">
+      <img src="cheese.jpg" alt="Cheese Pizza">
+      <h3>Cheese Pizza</h3>
+      <p class="price">$8</p>
+      <button onclick="orderPizza('Cheese Pizza')">Order</button>
+    </div>
+
+    <div class="pizza-card">
+      <img src="bbq chicken.jpg" alt="BBQ Chicken Pizza">
+      <h3>BBQ Chicken Pizza</h3>
+      <p class="price">$12</p>
+      <button onclick="orderPizza('BBQ Chicken Pizza')">Order</button>
+    </div>
+
+    <div class="pizza-card">
+      <img src="top-view-pepperoni-pizza-sliced-into-six-slices.jpg" alt="Veggie Pizza">
+      <h3>Veggie Pizza</h3>
+      <p class="price">$9</p>
+      <button onclick="orderPizza('Veggie Pizza')">Order</button>
+    </div>
+  </div>
+</section>
+<section class="contact-section" id="order">
+  <div class="contact-container">
+    <h2>Make your order</h2>
+    <p>Have a question or want to work with us? Send a message.</p>
+
+    <form class="contact-form">
+      <div class="form-group">
+        <input type="text" placeholder="Your Name" required />
+      </div>
+
+      <div class="form-group">
+        <input type="email" placeholder="Your Email" required />
+      </div>
+
+      <div class="form-group">
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+<footer class="footer" id="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2>Dominos Pizza</h2>
+      <p>Building clean and modern web experiences.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#order">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h3>Follow Me</h3>
+      <div class="social-icons">
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 MySite. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
